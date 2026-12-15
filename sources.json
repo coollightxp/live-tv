@@ -6,13 +6,13 @@
       {
         "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
         "status": "ok",
-        "latency_ms": 853,
+        "latency_ms": 232,
         "source": "iptv-org/cn"
       },
       {
         "url": "http://69.30.245.50/live/cctv1.m3u8",
         "status": "geo",
-        "latency_ms": 120,
+        "latency_ms": 116,
         "source": "iptv-org/cn"
       }
     ]
@@ -24,7 +24,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
         "status": "ok",
-        "latency_ms": 229,
+        "latency_ms": 234,
         "source": "iptv-org/cn"
       }
     ]
@@ -36,7 +36,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
         "status": "ok",
-        "latency_ms": 1512,
+        "latency_ms": 234,
         "source": "iptv-org/cn"
       }
     ]
@@ -48,8 +48,14 @@
       {
         "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
         "status": "ok",
-        "latency_ms": 234,
+        "latency_ms": 233,
         "source": "iptv-org/cn"
+      },
+      {
+        "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "status": "ok",
+        "latency_ms": 473,
+        "source": "vbskycn/iptv"
       }
     ]
   },
@@ -60,19 +66,19 @@
       {
         "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
         "status": "ok",
-        "latency_ms": 233,
+        "latency_ms": 234,
         "source": "iptv-org/cn"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 1272,
+        "latency_ms": 1432,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://go.bkpcp.top/mg/cctv13",
         "status": "geo",
-        "latency_ms": 1636,
+        "latency_ms": 773,
         "source": "iptv-org/cn"
       }
     ]
@@ -84,7 +90,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
         "status": "ok",
-        "latency_ms": 825,
+        "latency_ms": 236,
         "source": "iptv-org/cn"
       }
     ]
@@ -96,7 +102,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
         "status": "ok",
-        "latency_ms": 892,
+        "latency_ms": 234,
         "source": "iptv-org/cn"
       }
     ]
@@ -108,7 +114,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
         "status": "geo",
-        "latency_ms": 117,
+        "latency_ms": 118,
         "source": "iptv-org/cn"
       }
     ]
@@ -124,15 +130,15 @@
         "source": "iptv-org/cn"
       },
       {
-        "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 862,
+        "latency_ms": 963,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 870,
+        "latency_ms": 1076,
         "source": "vbskycn/iptv"
       }
     ]
@@ -144,7 +150,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
         "status": "ok",
-        "latency_ms": 230,
+        "latency_ms": 233,
         "source": "iptv-org/cn"
       }
     ]
@@ -156,7 +162,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
         "status": "ok",
-        "latency_ms": 917,
+        "latency_ms": 1150,
         "source": "iptv-org/cn"
       }
     ]
@@ -168,7 +174,7 @@
       {
         "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
         "status": "geo",
-        "latency_ms": 531,
+        "latency_ms": 478,
         "source": "iptv-org/cn"
       }
     ]
@@ -186,7 +192,7 @@
       {
         "url": "https://live.eac-news.com/CCTV/streams/cctv6.m3u8",
         "status": "geo",
-        "latency_ms": 266,
+        "latency_ms": 287,
         "source": "iptv-org/cn"
       }
     ]
@@ -198,7 +204,7 @@
       {
         "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
         "status": "ok",
-        "latency_ms": 812,
+        "latency_ms": 231,
         "source": "iptv-org/cn"
       }
     ]
@@ -210,8 +216,14 @@
       {
         "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
         "status": "ok",
-        "latency_ms": 230,
+        "latency_ms": 231,
         "source": "iptv-org/cn"
+      },
+      {
+        "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "status": "ok",
+        "latency_ms": 470,
+        "source": "vbskycn/iptv"
       }
     ]
   },
@@ -222,7 +234,7 @@
       {
         "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
         "status": "ok",
-        "latency_ms": 168,
+        "latency_ms": 166,
         "source": "iptv-org/cn"
       }
     ]
@@ -234,7 +246,7 @@
       {
         "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8",
         "status": "ok",
-        "latency_ms": 336,
+        "latency_ms": 1037,
         "source": "vbskycn/iptv"
       },
       {
@@ -252,7 +264,7 @@
       {
         "url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
         "status": "ok",
-        "latency_ms": 300,
+        "latency_ms": 349,
         "source": "vbskycn/iptv"
       }
     ]
@@ -264,13 +276,13 @@
       {
         "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
         "status": "ok",
-        "latency_ms": 766,
+        "latency_ms": 1020,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://0472.org/hls/cgtnd.m3u8",
         "status": "geo",
-        "latency_ms": 84,
+        "latency_ms": 226,
         "source": "vbskycn/iptv"
       }
     ]
@@ -282,7 +294,7 @@
       {
         "url": "https://0472.org/hls/cgtnx.m3u8",
         "status": "geo",
-        "latency_ms": 133,
+        "latency_ms": 136,
         "source": "vbskycn/iptv"
       }
     ]
@@ -294,7 +306,7 @@
       {
         "url": "https://0472.org/hls/cgtna.m3u8",
         "status": "geo",
-        "latency_ms": 126,
+        "latency_ms": 129,
         "source": "vbskycn/iptv"
       }
     ]
@@ -306,31 +318,7 @@
       {
         "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
         "status": "ok",
-        "latency_ms": 798,
-        "source": "vbskycn/iptv"
-      }
-    ]
-  },
-  {
-    "name": "东方卫视",
-    "category": "卫视",
-    "urls": [
-      {
-        "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-        "status": "ok",
-        "latency_ms": 759,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-        "status": "ok",
-        "latency_ms": 820,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-        "status": "ok",
-        "latency_ms": 885,
+        "latency_ms": 1209,
         "source": "vbskycn/iptv"
       }
     ]
@@ -342,7 +330,7 @@
       {
         "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
         "status": "geo",
-        "latency_ms": 664,
+        "latency_ms": 669,
         "source": "vbskycn/iptv"
       }
     ]
@@ -354,19 +342,19 @@
       {
         "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
         "status": "ok",
-        "latency_ms": 1445,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "status": "geo",
-        "latency_ms": 725,
+        "latency_ms": 1048,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 744,
+        "latency_ms": 485,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "status": "geo",
+        "latency_ms": 516,
         "source": "vbskycn/iptv"
       }
     ]
@@ -378,7 +366,7 @@
       {
         "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
         "status": "ok",
-        "latency_ms": 397,
+        "latency_ms": 542,
         "source": "vbskycn/iptv"
       }
     ]
@@ -390,13 +378,13 @@
       {
         "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 828,
+        "latency_ms": 1049,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 835,
+        "latency_ms": 1053,
         "source": "vbskycn/iptv"
       }
     ]
@@ -408,7 +396,7 @@
       {
         "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
         "status": "ok",
-        "latency_ms": 596,
+        "latency_ms": 586,
         "source": "vbskycn/iptv"
       }
     ]
@@ -418,21 +406,33 @@
     "category": "卫视",
     "urls": [
       {
-        "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "status": "geo",
-        "latency_ms": 838,
-        "source": "vbskycn/iptv"
-      },
-      {
         "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 862,
+        "latency_ms": 1050,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 893,
+        "latency_ms": 1085,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "status": "geo",
+        "latency_ms": 1088,
+        "source": "vbskycn/iptv"
+      }
+    ]
+  },
+  {
+    "name": "安徽导视",
+    "category": "地方台",
+    "urls": [
+      {
+        "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8",
+        "status": "ok",
+        "latency_ms": 773,
         "source": "vbskycn/iptv"
       }
     ]
@@ -444,19 +444,19 @@
       {
         "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
         "status": "ok",
-        "latency_ms": 610,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "status": "geo",
-        "latency_ms": 842,
+        "latency_ms": 565,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 852,
+        "latency_ms": 927,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "status": "geo",
+        "latency_ms": 940,
         "source": "vbskycn/iptv"
       }
     ]
@@ -468,7 +468,7 @@
       {
         "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4",
         "status": "geo",
-        "latency_ms": 1074,
+        "latency_ms": 1012,
         "source": "vbskycn/iptv"
       }
     ]
@@ -480,7 +480,7 @@
       {
         "url": "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8",
         "status": "geo",
-        "latency_ms": 500,
+        "latency_ms": 794,
         "source": "vbskycn/iptv"
       }
     ]
@@ -490,21 +490,21 @@
     "category": "卫视",
     "urls": [
       {
-        "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+        "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
         "status": "ok",
-        "latency_ms": 1927,
+        "latency_ms": 2263,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+        "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
         "status": "ok",
-        "latency_ms": 2195,
+        "latency_ms": 8697,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
         "status": "ok",
-        "latency_ms": 2249,
+        "latency_ms": 8698,
         "source": "vbskycn/iptv"
       }
     ]
@@ -516,7 +516,7 @@
       {
         "url": "https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 843,
+        "latency_ms": 926,
         "source": "vbskycn/iptv"
       }
     ]
@@ -526,9 +526,15 @@
     "category": "卫视",
     "urls": [
       {
+        "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "status": "ok",
+        "latency_ms": 424,
+        "source": "vbskycn/iptv"
+      },
+      {
         "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 1012,
+        "latency_ms": 932,
         "source": "vbskycn/iptv"
       }
     ]
@@ -540,7 +546,7 @@
       {
         "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
         "status": "ok",
-        "latency_ms": 1426,
+        "latency_ms": 1895,
         "source": "vbskycn/iptv"
       }
     ]
@@ -552,7 +558,7 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8",
         "status": "ok",
-        "latency_ms": 516,
+        "latency_ms": 525,
         "source": "vbskycn/iptv"
       }
     ]
@@ -564,19 +570,19 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 440,
+        "latency_ms": 437,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 515,
+        "latency_ms": 529,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 667,
+        "latency_ms": 678,
         "source": "vbskycn/iptv"
       }
     ]
@@ -588,31 +594,31 @@
       {
         "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
         "status": "ok",
-        "latency_ms": 1003,
+        "latency_ms": 602,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
         "status": "ok",
-        "latency_ms": 1184,
+        "latency_ms": 646,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 1221,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-        "status": "ok",
-        "latency_ms": 1376,
+        "latency_ms": 1344,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 1415,
+        "latency_ms": 1474,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+        "status": "ok",
+        "latency_ms": 1486,
         "source": "vbskycn/iptv"
       }
     ]
@@ -624,31 +630,31 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 438,
+        "latency_ms": 429,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
         "status": "ok",
-        "latency_ms": 483,
+        "latency_ms": 541,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
         "status": "ok",
-        "latency_ms": 500,
+        "latency_ms": 605,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 655,
+        "latency_ms": 648,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 656,
+        "latency_ms": 670,
         "source": "vbskycn/iptv"
       }
     ]
@@ -660,25 +666,25 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 429,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
-        "status": "ok",
-        "latency_ms": 580,
+        "latency_ms": 500,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 641,
+        "latency_ms": 662,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 665,
+        "latency_ms": 688,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+        "status": "ok",
+        "latency_ms": 949,
         "source": "vbskycn/iptv"
       }
     ]
@@ -690,7 +696,7 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 489,
+        "latency_ms": 487,
         "source": "vbskycn/iptv"
       }
     ]
@@ -702,19 +708,19 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 607,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
-        "status": "ok",
-        "latency_ms": 652,
+        "latency_ms": 596,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 1101,
+        "latency_ms": 1057,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
+        "status": "ok",
+        "latency_ms": 2158,
         "source": "vbskycn/iptv"
       }
     ]
@@ -726,7 +732,7 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8",
         "status": "ok",
-        "latency_ms": 513,
+        "latency_ms": 482,
         "source": "vbskycn/iptv"
       }
     ]
@@ -736,15 +742,15 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
         "status": "ok",
-        "latency_ms": 467,
+        "latency_ms": 499,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
         "status": "ok",
-        "latency_ms": 471,
+        "latency_ms": 961,
         "source": "vbskycn/iptv"
       }
     ]
@@ -754,27 +760,27 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
         "status": "ok",
-        "latency_ms": 443,
+        "latency_ms": 486,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
         "status": "ok",
-        "latency_ms": 471,
+        "latency_ms": 496,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
         "status": "ok",
-        "latency_ms": 518,
+        "latency_ms": 571,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 649,
+        "latency_ms": 660,
         "source": "vbskycn/iptv"
       }
     ]
@@ -784,27 +790,27 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
         "status": "ok",
-        "latency_ms": 481,
+        "latency_ms": 502,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 508,
+        "latency_ms": 529,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 525,
+        "latency_ms": 531,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 646,
+        "latency_ms": 657,
         "source": "vbskycn/iptv"
       }
     ]
@@ -816,13 +822,13 @@
       {
         "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
         "status": "ok",
-        "latency_ms": 430,
+        "latency_ms": 515,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 676,
+        "latency_ms": 1392,
         "source": "vbskycn/iptv"
       }
     ]
@@ -834,7 +840,7 @@
       {
         "url": "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8",
         "status": "ok",
-        "latency_ms": 418,
+        "latency_ms": 496,
         "source": "vbskycn/iptv"
       }
     ]
@@ -844,21 +850,21 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
         "status": "ok",
-        "latency_ms": 433,
+        "latency_ms": 501,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 505,
+        "latency_ms": 507,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 625,
+        "latency_ms": 651,
         "source": "vbskycn/iptv"
       }
     ]
@@ -868,21 +874,21 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
-        "status": "ok",
-        "latency_ms": 448,
-        "source": "vbskycn/iptv"
-      },
-      {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 501,
+        "latency_ms": 427,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 511,
+        "latency_ms": 431,
+        "source": "vbskycn/iptv"
+      },
+      {
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
+        "status": "ok",
+        "latency_ms": 479,
         "source": "vbskycn/iptv"
       }
     ]
@@ -894,13 +900,13 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
         "status": "ok",
-        "latency_ms": 459,
+        "latency_ms": 521,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 655,
+        "latency_ms": 642,
         "source": "vbskycn/iptv"
       }
     ]
@@ -912,7 +918,7 @@
       {
         "url": "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8",
         "status": "ok",
-        "latency_ms": 781,
+        "latency_ms": 1641,
         "source": "vbskycn/iptv"
       }
     ]
@@ -922,15 +928,15 @@
     "category": "地方台",
     "urls": [
       {
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
         "status": "ok",
-        "latency_ms": 646,
+        "latency_ms": 540,
         "source": "vbskycn/iptv"
       },
       {
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
         "status": "ok",
-        "latency_ms": 735,
+        "latency_ms": 670,
         "source": "vbskycn/iptv"
       }
     ]
@@ -942,19 +948,19 @@
       {
         "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 631,
+        "latency_ms": 646,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
         "status": "ok",
-        "latency_ms": 1389,
+        "latency_ms": 648,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
         "status": "ok",
-        "latency_ms": 1500,
+        "latency_ms": 835,
         "source": "vbskycn/iptv"
       }
     ]
@@ -966,7 +972,19 @@
       {
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8",
         "status": "ok",
-        "latency_ms": 528,
+        "latency_ms": 442,
+        "source": "vbskycn/iptv"
+      }
+    ]
+  },
+  {
+    "name": "深圳卫视",
+    "category": "卫视",
+    "urls": [
+      {
+        "url": "http://gmxw.7766.org:808/hls/45/index.m3u8",
+        "status": "ok",
+        "latency_ms": 1881,
         "source": "vbskycn/iptv"
       }
     ]
@@ -978,13 +996,25 @@
       {
         "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
         "status": "ok",
-        "latency_ms": 947,
+        "latency_ms": 1105,
         "source": "vbskycn/iptv"
       },
       {
         "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
         "status": "ok",
-        "latency_ms": 954,
+        "latency_ms": 2708,
+        "source": "vbskycn/iptv"
+      }
+    ]
+  },
+  {
+    "name": "甘肃卫视",
+    "category": "卫视",
+    "urls": [
+      {
+        "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
+        "status": "ok",
+        "latency_ms": 369,
         "source": "vbskycn/iptv"
       }
     ]
@@ -996,7 +1026,7 @@
       {
         "url": "https://live.264788.xyz/channel/fujianxiangcungonggong?streamid=1cf7fc3a8f6d160c33b43c2f9507a0cc&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 154,
+        "latency_ms": 145,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1006,27 +1036,27 @@
     "category": "地方台",
     "urls": [
       {
+        "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+        "status": "geo",
+        "latency_ms": 129,
+        "source": "vbskycn/iptv"
+      },
+      {
         "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 111,
+        "latency_ms": 132,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 122,
-        "source": "vbskycn/iptv"
-      },
-      {
-        "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-        "status": "geo",
-        "latency_ms": 127,
+        "latency_ms": 283,
         "source": "vbskycn/iptv"
       },
       {
         "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=221239fcf3c7edb274f2f0760fe47f96&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 139,
+        "latency_ms": 305,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1038,7 +1068,7 @@
       {
         "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
         "status": "ok",
-        "latency_ms": 740,
+        "latency_ms": 1024,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1050,7 +1080,7 @@
       {
         "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
         "status": "ok",
-        "latency_ms": 1247,
+        "latency_ms": 1014,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1062,7 +1092,7 @@
       {
         "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
         "status": "ok",
-        "latency_ms": 919,
+        "latency_ms": 827,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1074,7 +1104,7 @@
       {
         "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
         "status": "ok",
-        "latency_ms": 1143,
+        "latency_ms": 903,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1086,7 +1116,7 @@
       {
         "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
         "status": "ok",
-        "latency_ms": 852,
+        "latency_ms": 734,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1096,9 +1126,15 @@
     "category": "卫视",
     "urls": [
       {
+        "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "status": "ok",
+        "latency_ms": 450,
+        "source": "vbskycn/iptv"
+      },
+      {
         "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 904,
+        "latency_ms": 933,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1110,7 +1146,7 @@
       {
         "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 862,
+        "latency_ms": 952,
         "source": "vbskycn/iptv"
       }
     ]
@@ -1122,7 +1158,7 @@
       {
         "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
         "status": "geo",
-        "latency_ms": 863,
+        "latency_ms": 923,
         "source": "vbskycn/iptv"
       }
     ]

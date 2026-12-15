@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-14 23:38:22 UTC",
+  "updated_at": "2026-12-15 17:10:57 UTC",
   "region": "overseas",
   "sources_up": [
     "vbskycn/iptv",
     "iptv-org/cn"
   ],
   "sources_down": [],
-  "candidates": 131,
-  "alive": 88,
+  "candidates": 137,
+  "alive": 92,
   "geo_limited": 33,
-  "dead": 10,
-  "deep_checked": 90,
+  "dead": 12,
+  "deep_checked": 94,
   "deep_removed": 2,
-  "channels": 67,
-  "lines": 121,
+  "channels": 69,
+  "lines": 125,
   "by_category": {
     "央视": 21,
-    "卫视": 17,
-    "地方台": 29
+    "卫视": 18,
+    "地方台": 30
   }
 }
